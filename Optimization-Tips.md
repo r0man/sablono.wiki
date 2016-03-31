@@ -2,7 +2,7 @@
 
 You can explicitly set the attributes to `{}` and avoid the ambiguity of children vs attributes that would need to be resolved during runtime. Observe:
 
-```
+```clojure
 (macroexpand-1 '(html [:a (foo)]))
 =>
 (clojure.core/let
@@ -10,8 +10,12 @@ You can explicitly set the attributes to `{}` and avoid the ambiguity of childre
  (clojure.core/apply
   js/React.createElement
   "a"
-  (if (clojure.core/map? attrs99902) (sablono.interpreter/attributes attrs99902) nil)
-  (if (clojure.core/map? attrs99902) nil [(sablono.interpreter/interpret attrs99902)])))
+  (if (clojure.core/map? attrs99902) 
+        (sablono.interpreter/attributes attrs99902) 
+        nil)
+  (if (clojure.core/map? attrs99902) 
+        nil 
+        [(sablono.interpreter/interpret attrs99902)])))
 
 
 (macroexpand-1 '(html [:a {} (foo)]))
