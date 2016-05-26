@@ -22,6 +22,16 @@ You can explicitly set the attributes to `{}` and avoid the ambiguity of childre
 => (js/React.createElement "a" nil (sablono.interpreter/interpret (foo)))
 ```
 
+# Avoid `for`
+Not really sablono specific but I think it fits here:
+`for` macro generates a ton of code because it is very powerful. Often, though, you don't need the lazyness of `for` and the flexibility and would be better off with a simple `mapv`.
+
+```clojure
+(macroexpand-1 '(for [x y]
+                  [:span "hi"]))
+; => <omitted since it's very very long>
+```
+
 # Avoid interpretation call
 
 You can further add a type hint to avoid the call to `interpret`:
