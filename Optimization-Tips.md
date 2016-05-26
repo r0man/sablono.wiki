@@ -32,6 +32,8 @@ Not really sablono specific but I think it fits here:
 ; => <omitted since it's very very long>
 ```
 
+**Challenge**: Can you write us a `for-x` macro that accepts similar options to `for` but is not lazy and turns the code into a bunch of `transducers/mapv/filter/keep` calls?
+
 # Avoid interpretation call
 
 You can further add a type hint to avoid the call to `interpret`:
