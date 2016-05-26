@@ -43,6 +43,8 @@ You can further add a type hint to avoid the call to `interpret`:
 
 Obviously, only do this if your `(foo)` function call returns React elements.
 
+Note that, even though the type hint says `^String`, the function (or variable) doesn't have to return a string. This is only used because this type hint is the only one that sablono recognizes and removes the interpretation call. The function can also return a vector or list of (React) elements.
+
 # (Hack) Manually minify calls to `React.creatElement`
 
 **Use at your own risk**.
