@@ -31,6 +31,8 @@ You can further add a type hint to avoid the call to `interpret`:
 => (js/React.createElement "a" nil (foo))
 ```
 
+Obviously, only do this if your `(foo)` function call returns React elements.
+
 # (Hack) Manually minify calls to `React.creatElement`
 
 **Use at your own risk**.
