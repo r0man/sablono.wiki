@@ -49,7 +49,7 @@ Note that, even though the type hint says `^String`, the function (or variable) 
 
 # (Hack) Manually minify calls to `React.creatElement`
 
-**UPDATE:** For a non-compressed production build the difference of the following was around 4kb for me, however, with gzip and brotli the difference was less than 400 bytes. So the following might not be worth it:
+**UPDATE:** For a non-compressed production build the difference of the following was around 4kb for me, however, with gzip and brotli the difference was less than 400 bytes. So the following [might not be worth it](https://github.com/google/closure-compiler/wiki/FAQ#closure-compiler-inlined-all-my-strings-which-made-my-code-size-bigger-why-did-it-do-that):
 
 **Use at your own risk**.
 
