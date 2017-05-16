@@ -32,7 +32,9 @@ Not really sablono specific but I think it fits here:
 ; => <omitted since it's very very long>
 ```
 
-**Challenge**: Can you write us a `for-x` macro that accepts similar options to `for` but is not lazy and turns the code into a bunch of `transducers/mapv/filter/keep` calls?
+Note also that the body (here: `[:span "hi"]`) will be emitted twice, which can lead to even larger JS code when your body is big. 
+
+There is much less powerful and eager macros here: https://gist.github.com/rauhs/d49d6f8a6f5fbb8230647c5b2ac210b2
 
 # Avoid interpretation call
 
