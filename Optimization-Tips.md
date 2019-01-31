@@ -49,7 +49,7 @@ Obviously, only do this if your `(foo)` function call returns React elements.
 
 Note that, even though the type hint says `^String`, the function (or variable) doesn't have to return a string. This is only used because this type hint is the only one that sablono recognizes and removes the interpretation call. The function can also return a vector or list of (React) elements.
 
-# (Hack) Manually minify calls to `React.creatElement`
+# (Hack) Manually minify calls to `React.createElement`
 
 **UPDATE:** For a non-compressed production build the difference of the following was around 4kb for me, however, with gzip and brotli the difference was less than 400 bytes. So the following [might not be worth it](https://github.com/google/closure-compiler/wiki/FAQ#closure-compiler-inlined-all-my-strings-which-made-my-code-size-bigger-why-did-it-do-that):
 
